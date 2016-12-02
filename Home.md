@@ -17,5 +17,5 @@ Welcome to the test wiki!
 
 # 문서 링크
 [Test1](https://github.com)
-[테스트 링크](httl://www.naver.com)
+[테스트 링크](http://www.naver.com)
 [미생성된 문서](https://github.com/jihyun-prak/test/wiki/위키생성)
